@@ -8,7 +8,7 @@
 <hr/>
        
 # Sobre mim
-Aspirante a desenvolver com paixão pela construção de soluções inovadoras. Trago conhecimentos em linguagens como Python e JavaScript, com experiência prática em projetos acadêmicos envolvendo desenvolvimento web. Apesar de minha jornada profissional estar no início, meu entusiasmo em aprender e aplicar novas habilidades é evidente. Estou em busca de oportunidades para contribuir efetivamente em projetos desafiadores, comprometendo-me a crescer e evoluir continuamente como profissional de TI. Movido pela curiosidade e dedicação, estou pronto para enfrentar os desafios do mundo do desenvolvimento de software.
+Aspirante a desenvolver com paixão pela construção de soluções inovadoras. Trago conhecimentos em linguagens como Python e JavaScript, com experiência prática em projetos acadêmicos envolvendo desenvolvimento web. Sempre e busca de aprender e melhorar cada vez mais.
 
 <hr/>
   
