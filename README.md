@@ -8,7 +8,7 @@
 <hr/>
        
 # Sobre mim
-Aspirante a desenvolver com paixão pela construção de soluções inovadoras. Trago conhecimentos em linguagens como Python e JavaScript, com experiência prática em projetos acadêmicos envolvendo desenvolvimento web. Sempre e busca de aprender e melhorar cada vez mais.
+Aspirante a desenvolver com paixão pela construção de soluções inovadoras. Trago conhecimentos em linguagens como Python e JavaScript, com experiência prática em projetos acadêmicos envolvendo desenvolvimento web. Sempre em busca de aprender e melhorar cada vez mais.
 
 <hr/>
   
